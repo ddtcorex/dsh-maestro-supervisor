@@ -37,7 +37,7 @@ Host tools registered with `ctx.tools.register`:
 ## Requirements
 
 - Node.js `^24.22.3 || >=26.13.1` and pnpm 11+.
-- DSH 0.3.x only: `engines.dsh` and the `@deepseek-ai/dsh-client-*` peers are `>=0.3.0-0 <0.4.0-0`, and the cordis peer is `~4.2.0`.
+- DSH 0.3.x and 0.4.x: `engines.dsh` and the `@deepseek-ai/dsh-client-*` peers are `>=0.3.0-0 <0.5.0-0`, and the cordis peer is `~4.2.0 || ~4.3.0`.
 
 ## Install
 
