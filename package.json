@@ -10,7 +10,7 @@
   },
   "engines": {
     "node": "^24.22.3 || >=26.13.1",
-    "dsh": ">=0.3.0-0 <0.4.0-0"
+    "dsh": ">=0.3.0-0 <0.5.0-0"
   },
   "type": "module",
   "main": "./lib/index.js",
@@ -65,18 +65,18 @@
     "test:watch": "vitest"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0",
-    "@deepseek-ai/dsh-client-connection": ">=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-client-ui-slots": ">=0.3.0-0 <0.4.0-0"
+    "@deepseek-ai/cordis": "~4.2.0 || ~4.3.0",
+    "@deepseek-ai/dsh-client-connection": ">=0.3.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.3.0-0 <0.5.0-0"
   },
   "dependencies": {
     "fzstd": "0.1.1"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.2.1",
-    "@deepseek-ai/dsh-client-connection": "0.3.0-rc.4",
-    "@deepseek-ai/dsh-client-ui-slots": "0.3.0-rc.4",
-    "@deepseek-ai/dsh-llm": "0.3.0-rc.4",
+    "@deepseek-ai/cordis": "4.3.0",
+    "@deepseek-ai/dsh-client-connection": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.4.0-rc.1",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",

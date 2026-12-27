@@ -4,6 +4,7 @@
 
 ### Changed
 
+- Support DSH 0.4.x beside 0.3.x: `engines.dsh` and every `@deepseek-ai/dsh-*` peer are `>=0.3.0-0 <0.5.0-0`, the cordis peer is `~4.2.0 || ~4.3.0`, and devDependencies type-check against DSH 0.4.0-rc.1 and cordis 4.3.0.
 - The health probe, the boot-lock port wait and the `dsh-safe-restart` script now target the `dsh web` webserver on `127.0.0.1:3082` instead of the retired Maestro proxy on `:3080`; the listener detection and port-free check use `:3082` only. The probe still requests `/manifest.webmanifest` and accepts 200/401.
 
 ## [0.19.0] - 2026-12-22
